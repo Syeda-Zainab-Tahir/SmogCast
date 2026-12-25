@@ -1,0 +1,15 @@
+SCALING n=64 cells=4096 sim_seconds=0.086358 ns_per_cell_update=17.569538 checksum_avg=44.0414
+SCALING n=64 cells=4096 sim_seconds=0.099038 ns_per_cell_update=20.149344 checksum_avg=44.0414
+SCALING n=64 cells=4096 sim_seconds=0.077443 ns_per_cell_update=15.755866 checksum_avg=44.0414
+SCALING n=128 cells=16384 sim_seconds=0.285771 ns_per_cell_update=14.535072 checksum_avg=44.8960
+SCALING n=128 cells=16384 sim_seconds=0.268258 ns_per_cell_update=13.644329 checksum_avg=44.8960
+SCALING n=128 cells=16384 sim_seconds=0.292001 ns_per_cell_update=14.851932 checksum_avg=44.8960
+SCALING n=256 cells=65536 sim_seconds=1.095279 ns_per_cell_update=13.927198 checksum_avg=45.7067
+SCALING n=256 cells=65536 sim_seconds=1.058766 ns_per_cell_update=13.462901 checksum_avg=45.7067
+SCALING n=256 cells=65536 sim_seconds=1.103365 ns_per_cell_update=14.030013 checksum_avg=45.7067
+SCALING n=512 cells=262144 sim_seconds=5.093771 ns_per_cell_update=16.192663 checksum_avg=44.0247
+SCALING n=512 cells=262144 sim_seconds=4.598373 ns_per_cell_update=14.617833 checksum_avg=44.0247
+SCALING n=512 cells=262144 sim_seconds=4.932002 ns_per_cell_update=15.678413 checksum_avg=44.0247
+SCALING n=1024 cells=1048576 sim_seconds=19.794615 ns_per_cell_update=15.731346 checksum_avg=43.2629
+SCALING n=1024 cells=1048576 sim_seconds=19.666846 ns_per_cell_update=15.629805 checksum_avg=43.2629
+SCALING n=1024 cells=1048576 sim_seconds=19.508753 ns_per_cell_update=15.504164 checksum_avg=43.2629

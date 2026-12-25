@@ -1,0 +1,10 @@
+PROFILE read_initial=0.006240 read_weather=0.452456 simulation=0.034224 update=0.033712 stats=0.000510 print=0.000002 save=0.013783 total=0.509246 final_avg=43.0001
+PROFILE read_initial=0.007311 read_weather=0.599302 simulation=0.037755 update=0.037194 stats=0.000557 print=0.000002 save=0.012112 total=0.661087 final_avg=43.0001
+PROFILE read_initial=0.005659 read_weather=0.470514 simulation=0.034917 update=0.034374 stats=0.000539 print=0.000001 save=0.012119 total=0.525983 final_avg=43.0001
+PROFILE read_initial=0.006774 read_weather=0.452169 simulation=0.033285 update=0.032774 stats=0.000509 print=0.000001 save=0.011482 total=0.508035 final_avg=43.0001
+PROFILE read_initial=0.005622 read_weather=0.444591 simulation=0.034811 update=0.034284 stats=0.000524 print=0.000002 save=0.013056 total=0.500858 final_avg=43.0001
+PROFILE read_initial=0.006476 read_weather=0.494454 simulation=0.038028 update=0.037451 stats=0.000574 print=0.000001 save=0.011661 total=0.553393 final_avg=43.0001
+PROFILE read_initial=0.006163 read_weather=0.485458 simulation=0.036299 update=0.035761 stats=0.000534 print=0.000002 save=0.012073 total=0.542869 final_avg=43.0001
+PROFILE read_initial=0.006547 read_weather=0.502491 simulation=0.036948 update=0.036373 stats=0.000572 print=0.000001 save=0.013401 total=0.561994 final_avg=43.0001
+PROFILE read_initial=0.006314 read_weather=0.523547 simulation=0.044501 update=0.043881 stats=0.000616 print=0.000002 save=0.015794 total=0.592952 final_avg=43.0001
+PROFILE read_initial=0.008175 read_weather=0.562445 simulation=0.038304 update=0.037724 stats=0.000576 print=0.000002 save=0.013085 total=0.625988 final_avg=43.0001
